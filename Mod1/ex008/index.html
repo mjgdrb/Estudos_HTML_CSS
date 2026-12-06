@@ -9,14 +9,36 @@
     <h1>HTML Medias</h1>
     <hr>
 
-    <h2>Dinamic Images</h2>
+    <h2>Audio</h2>
 
-    <picture>
-        <source media="(max-width: 750px)" srcset="Images/photo-p.png" type="image/png">
-        <source media="(max-width: 1050px)" srcset="Images/photo-m.png" type="image/png">
-        <img src="Images/photo-g.png" alt="Photo">
-    </picture>
+    <!-- MP3 WAV OGG-->
 
-    <audio src="Media/Silent Partner - Spring In My Step.mp3" controls autoplay></audio>
+    <p>
+        <h3>Music</h3>
+
+        <p>Using the <strong>audio</strong> tag with 'controls' and 'autoplay' attributes</p>
+
+        <audio src="Media/SilentPartner_SpringInMyStep.mp3" controls autoplay></audio>
+    </p>
+
+    <p>
+        <h3>Podcast</h3>
+
+        <p>Using the <strong>audio</strong> tag with 'preload=metadata', 'autoplay', 'controls' attributes</p>
+
+        <audio preload="metadata" controls>
+            <source src="Media/guanacast-33.mp3" type="audio/mpeg">
+        </audio>
+    </p>
+
+    
+    <p>
+        <h3>Downloads</h3>
+
+        <p><a href="Media/SilentPartner_SpringInMyStep.mp3">Download music</a></p>
+        
+        <p><a href="Media/guanacast-33.mp3">Download Podcast</a></p>
+    </p>
+    
 </body>
 </html>
