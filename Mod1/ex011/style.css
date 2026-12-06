@@ -1,9 +1,15 @@
 body {
     background-color: burlywood;
-    color: brown;
+    color: chocolate;
     text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
 }
 
 h1 {
-    color: chocolate;
+    color: brown;
+}
+
+p {
+    color: black;
 }
