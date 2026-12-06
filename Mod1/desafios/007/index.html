@@ -6,9 +6,15 @@
     <title>Seventh challenge</title>
 </head>
 <body>
-    <h1>Dinamic image challenge</h1>
+    <h1>Dynamic image challenge</h1>
     <hr>
 
-    
+    <picture>
+        <source media="(max-width: 800px)" srcset="images/photo-p.png" sizes="image/png">
+        <source media="(max-width: 1050px)" srcset="images/photo-m.png" sizes="image/png">
+        <img src="images/photo-g.png" alt="Photo">
+    </picture>
+
+
 </body>
 </html>
