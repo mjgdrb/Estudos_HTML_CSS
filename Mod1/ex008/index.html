@@ -18,7 +18,10 @@
 
         <p>Using the <strong>audio</strong> tag with 'controls' and 'autoplay' attributes</p>
 
-        <audio src="Media/SilentPartner_SpringInMyStep.mp3" controls autoplay></audio>
+        <audio preload="metadata" controls>
+            <source src="Media/SilentPartner_SpringInMyStep.mp3" type="audio/mpeg">
+
+        </audio>
     </p>
 
     <p>
